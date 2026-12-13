@@ -12,6 +12,9 @@
 <link rel="canonical" href="https://ishantrajbista.com.np/">
 <link rel="icon" type="image/png" sizes="48x48" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/cormorant-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Ishant Raj Bista">
 <meta property="og:title" content="Ishant Raj Bista · MBBS Student at BPKIHS">
@@ -31,10 +34,10 @@
 {"@type":"Person","@id":"https://ishantrajbista.com.np/#person","name":"Ishant Raj Bista","givenName":"Ishant","familyName":"Bista","url":"https://ishantrajbista.com.np/","image":"https://ishantrajbista.com.np/img/headshot.webp","jobTitle":"Medical student","description":"Third-year MBBS student at B.P. Koirala Institute of Health Sciences in Dharan, Nepal. Presenting author of a poster case report at the 30th Annual Scientific Program, BPKIHS, and organiser of student medical events.","affiliation":{"@type":"CollegeOrUniversity","name":"B.P. Koirala Institute of Health Sciences","alternateName":"BPKIHS","url":"https://bpkihs.edu/","sameAs":"https://en.wikipedia.org/wiki/B._P._Koirala_Institute_of_Health_Sciences"},"alumniOf":{"@type":"HighSchool","name":"Bal Kalyan Vidya Mandir"},"homeLocation":{"@type":"Place","address":{"@type":"PostalAddress","addressLocality":"Dharan","addressRegion":"Koshi Province","addressCountry":"NP"}},"knowsAbout":["Clinical research","Case reports","Medical writing","Public speaking","Photography","Graphic design"],"award":["1st place, poster competition, Blood Week 2024, BPKIHS","2nd rank, Nepal Science Olympiad 2022","Champion, PEA Quiz Competition, Morang and Sunsari regional","Star of the Day, Dharan Toastmasters Club"],"memberOf":[{"@type":"Organization","name":"BPKIHS Stroke Team, Students' Wing"},{"@type":"Organization","name":"BPKIHS Students' Blood Donation Committee"},{"@type":"Organization","name":"Dharan Toastmasters Club"}],"sameAs":["https://www.linkedin.com/in/ishant-raj-bista-590644304/"]}
 ]}
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:"Cormorant Garamond";src:url(fonts/cormorant.woff2) format("woff2");font-weight:300 700;font-style:normal;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(fonts/cormorant-italic.woff2) format("woff2");font-weight:300 700;font-style:italic;font-display:swap}
+@font-face{font-family:Manrope;src:url(fonts/manrope.woff2) format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
 :root{color-scheme:dark;--bg:#04050b;--ink:#eef1f7;--dim:#a9b2c6;--mute:#7c869c;--teal:#5fe0d6;--sky:#7fb8ff;--coral:#ff7a59;--rose:#e2405a;--gold:#ffd27a;--line:rgba(190,215,255,.14);--card:rgba(9,13,28,.72);--card2:rgba(12,18,38,.55);--serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;--sans:Manrope,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--glow:linear-gradient(100deg,var(--teal),var(--sky) 40%,var(--coral) 75%,var(--rose))}
 :root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -333,7 +336,7 @@ footer{padding:28px max(5vw,16px) max(28px,env(safe-area-inset-bottom));border-t
 <main>
   <section class="band solid" id="about" aria-labelledby="h-about">
     <div class="in about">
-      <figure class="portrait"><img src="img/headshot.webp" width="960" height="1200" alt="Portrait of Ishant Raj Bista in a navy blazer and white shirt"></figure>
+      <figure class="portrait"><img src="img/headshot.webp" width="960" height="1200" alt="Portrait of Ishant Raj Bista in a navy blazer and white shirt" loading="lazy"></figure>
       <div>
         <p class="kicker">About</p>
         <h2 id="h-about">Understand it properly, <em>explain it simply.</em></h2>
