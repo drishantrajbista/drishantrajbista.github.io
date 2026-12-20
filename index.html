@@ -47,6 +47,8 @@
 html{scroll-behavior:smooth;scroll-padding-top:76px;background:var(--bg);accent-color:var(--teal);scrollbar-color:color-mix(in srgb,var(--ink) 30%,transparent) var(--bg)}
 body{margin:0;color:var(--ink);font:16.5px/1.62 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block;height:auto}
+/* discourage saving photos: no iOS long-press menu, no selecting or dragging images */
+img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-user-drag:none}
 a{color:inherit}
 ::selection{background:color-mix(in srgb,var(--teal) 35%,transparent)}
 :focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:6px}
@@ -463,7 +465,6 @@ footer{padding:28px max(5vw,16px) max(28px,env(safe-area-inset-bottom));border-t
         <figure><div class="f" style="--r:1400/916"><img src="img/campus3.webp" srcset="img/campus3-800.webp 800w, img/campus3.webp 1400w" sizes="(max-width:900px) 85vw, 680px" width="1400" height="916" alt="The BPKIHS main block with an old tree in the foreground" loading="lazy"></div><figcaption><b>Our BPKIHS</b>Main block and the old tree</figcaption></figure>
         <figure><div class="f" style="--r:1080/701"><img src="img/rayofhope.webp" srcset="img/rayofhope-800.webp 800w, img/rayofhope.webp 1080w" sizes="(max-width:900px) 85vw, 680px" width="1080" height="701" alt="Ray of Hope: a night city seen from a hill, with a searchlight beam" loading="lazy"></div><figcaption><b>After dark</b>Ray of Hope</figcaption></figure>
         <figure><div class="f" style="--r:950/534"><img src="img/r_road.webp" width="950" height="534" alt="An empty highway with green hills and a wide blue sky, from a motorbike trip" loading="lazy"></div><figcaption><b>On the road</b>Highway, on a bike trip</figcaption></figure>
-        <figure><div class="f" style="--r:1600/1067"><img src="img/hill_road.webp" srcset="img/hill_road-800.webp 800w, img/hill_road.webp 1600w" sizes="(max-width:900px) 85vw, 680px" width="1600" height="1067" alt="A green hillside road under a blue sky" loading="lazy"></div><figcaption><b>On the road</b>Hill highway</figcaption></figure>
         <figure><div class="f" style="--r:475/594"><img src="img/g_pokhara.webp" width="475" height="594" alt="A golden Ganesh statue lit up at dusk under a deep blue sky, Pokhara" loading="lazy"></div><figcaption><b>On the road</b>Ganesh at dusk · Pokhara</figcaption></figure>
         <figure><div class="f" style="--r:1600/1066"><img src="img/pink_temple.webp" srcset="img/pink_temple-800.webp 800w, img/pink_temple.webp 1600w" sizes="(max-width:900px) 85vw, 680px" width="1600" height="1066" alt="A large pink carved shikhara temple under clouds" loading="lazy"></div><figcaption><b>Temples &amp; stone</b>Pink sandstone temple</figcaption></figure>
         <figure><div class="f" style="--r:1066/1600"><img src="img/jain.webp" srcset="img/jain-800.webp 800w, img/jain.webp 1066w" sizes="(max-width:900px) 60vw, 340px" width="1066" height="1600" alt="A standing Jain statue framed by carved pink pillars" loading="lazy"></div><figcaption><b>Temples &amp; stone</b>Between the pillars</figcaption></figure>
@@ -480,10 +481,6 @@ footer{padding:28px max(5vw,16px) max(28px,env(safe-area-inset-bottom));border-t
       <div class="more">
         <figure><div class="f"><img src="img/temple_path.webp" srcset="img/temple_path-800.webp 800w, img/temple_path.webp 1600w" sizes="(max-width:600px) 92vw, (max-width:900px) 46vw, 400px" width="1600" height="1066" alt="A stone path through manicured hedges in a temple garden" loading="lazy"></div><figcaption>Garden path</figcaption></figure>
         <figure><div class="f"><img src="img/walkway.webp" srcset="img/walkway-800.webp 800w, img/walkway.webp 1600w" sizes="(max-width:600px) 92vw, (max-width:900px) 46vw, 400px" width="1600" height="1067" alt="A colourful pergola walkway in a park" loading="lazy"></div><figcaption>Colour walk</figcaption></figure>
-        <figure><div class="f"><img src="img/peacock.webp" srcset="img/peacock-800.webp 800w, img/peacock.webp 1067w" sizes="(max-width:600px) 92vw, (max-width:900px) 46vw, 400px" width="1067" height="1600" alt="A painted peacock statue in a park" loading="lazy"></div><figcaption>Peacock</figcaption></figure>
-        <figure><div class="f"><img src="img/rhino.webp" srcset="img/rhino-800.webp 800w, img/rhino.webp 1600w" sizes="(max-width:600px) 92vw, (max-width:900px) 46vw, 400px" width="1600" height="1067" alt="A rhino statue in a garden" loading="lazy"></div><figcaption>Rhino statue</figcaption></figure>
-        <figure><div class="f"><img src="img/museum_python.webp" srcset="img/museum_python-800.webp 800w, img/museum_python.webp 1600w" sizes="(max-width:600px) 92vw, (max-width:900px) 46vw, 400px" width="1600" height="1066" alt="A mounted python skeleton in a natural history museum" loading="lazy"></div><figcaption>Python skeleton, natural history museum</figcaption></figure>
-        <figure><div class="f"><img src="img/museum_fawn.webp" srcset="img/museum_fawn-800.webp 800w, img/museum_fawn.webp 1600w" sizes="(max-width:600px) 92vw, (max-width:900px) 46vw, 400px" width="1600" height="1066" alt="A preserved fawn specimen in a glass tank" loading="lazy"></div><figcaption>Specimen, natural history museum</figcaption></figure>
       </div>
       <p class="credit">Photographs by Ishant Raj Bista</p>
     </div>
@@ -754,7 +751,7 @@ onScroll();
 })();
 (function () {
   // Discourage casual image saving: no context menu or dragging on images.
-  function isImg(e) { return e.target && e.target.tagName === 'IMG'; }
+  function isImg(e) { return e.target && e.target.closest && !!e.target.closest('img, figure, .portrait, .cover'); }
   document.addEventListener('contextmenu', function (e) { if (isImg(e)) e.preventDefault(); });
   document.addEventListener('dragstart', function (e) { if (isImg(e)) e.preventDefault(); });
 })();
