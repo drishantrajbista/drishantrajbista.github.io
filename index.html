@@ -47,6 +47,8 @@
 html{scroll-behavior:smooth;scroll-padding-top:76px;background:var(--bg);accent-color:var(--teal);scrollbar-color:color-mix(in srgb,var(--ink) 30%,transparent) var(--bg)}
 body{margin:0;color:var(--ink);font:16.5px/1.62 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block;height:auto}
+/* discourage saving photos: no iOS long-press menu, no selecting or dragging images */
+img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-user-drag:none}
 a{color:inherit}
 ::selection{background:color-mix(in srgb,var(--teal) 35%,transparent)}
 :focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:6px}
@@ -754,7 +756,7 @@ onScroll();
 })();
 (function () {
   // Discourage casual image saving: no context menu or dragging on images.
-  function isImg(e) { return e.target && e.target.tagName === 'IMG'; }
+  function isImg(e) { return e.target && e.target.closest && !!e.target.closest('img, figure, .portrait, .cover'); }
   document.addEventListener('contextmenu', function (e) { if (isImg(e)) e.preventDefault(); });
   document.addEventListener('dragstart', function (e) { if (isImg(e)) e.preventDefault(); });
 })();
