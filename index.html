@@ -228,6 +228,9 @@ h1 .l2{padding-left:.55em;font-style:italic;color:var(--teal)}
 .track img{width:100%;height:100%;object-fit:cover}
 .track figcaption{height:52px;display:flex;align-items:center;gap:10px;font-size:15px;color:var(--dim);white-space:nowrap}
 .track figcaption b{font-weight:600;color:var(--teal);font-size:13px}
+/* BPKIHS campus leads the gallery, ringed in teal */
+.track .hl .f{position:relative;border:2px solid var(--teal);box-shadow:0 0 0 4px color-mix(in srgb,var(--teal) 18%,transparent)}
+.track .hl .badge{z-index:1;background:var(--teal);color:var(--on-teal)}
 #h-more{margin:0}
 .more{columns:3 260px;column-gap:18px;margin-top:64px}
 .more figure{break-inside:avoid;margin:0 0 18px}
@@ -455,6 +458,9 @@ footer{padding:28px max(5vw,16px) max(28px,env(safe-area-inset-bottom));border-t
         <div class="arrows"><button type="button" id="prev" aria-label="Previous photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button type="button" id="next" aria-label="Next photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
       </div>
       <div class="track" id="track" tabindex="0" role="region" aria-label="Photo gallery, scroll sideways">
+        <figure class="hl"><div class="f" style="--r:1400/916"><span class="badge">Featured</span><img src="img/campus1.webp" srcset="img/campus1-800.webp 800w, img/campus1.webp 1400w" sizes="(max-width:900px) 85vw, 680px" width="1400" height="916" alt="The BPKIHS main block photographed in evening light" loading="lazy"></div><figcaption><b>Our BPKIHS</b>Main block, evening light</figcaption></figure>
+        <figure><div class="f" style="--r:1400/916"><img src="img/campus2.webp" srcset="img/campus2-800.webp 800w, img/campus2.webp 1400w" sizes="(max-width:900px) 85vw, 680px" width="1400" height="916" alt="The BPKIHS entrance portico seen from above" loading="lazy"></div><figcaption><b>Our BPKIHS</b>Entrance portico from above</figcaption></figure>
+        <figure><div class="f" style="--r:1400/916"><img src="img/campus3.webp" srcset="img/campus3-800.webp 800w, img/campus3.webp 1400w" sizes="(max-width:900px) 85vw, 680px" width="1400" height="916" alt="The BPKIHS main block with an old tree in the foreground" loading="lazy"></div><figcaption><b>Our BPKIHS</b>Main block and the old tree</figcaption></figure>
         <figure><div class="f" style="--r:1080/701"><img src="img/rayofhope.webp" srcset="img/rayofhope-800.webp 800w, img/rayofhope.webp 1080w" sizes="(max-width:900px) 85vw, 680px" width="1080" height="701" alt="Ray of Hope: a night city seen from a hill, with a searchlight beam" loading="lazy"></div><figcaption><b>After dark</b>Ray of Hope</figcaption></figure>
         <figure><div class="f" style="--r:950/534"><img src="img/r_road.webp" width="950" height="534" alt="An empty highway with green hills and a wide blue sky, from a motorbike trip" loading="lazy"></div><figcaption><b>On the road</b>Highway, on a bike trip</figcaption></figure>
         <figure><div class="f" style="--r:1600/1067"><img src="img/hill_road.webp" srcset="img/hill_road-800.webp 800w, img/hill_road.webp 1600w" sizes="(max-width:900px) 85vw, 680px" width="1600" height="1067" alt="A green hillside road under a blue sky" loading="lazy"></div><figcaption><b>On the road</b>Hill highway</figcaption></figure>
@@ -464,9 +470,6 @@ footer{padding:28px max(5vw,16px) max(28px,env(safe-area-inset-bottom));border-t
         <figure><div class="f" style="--r:475/633"><img src="img/flower.webp" width="475" height="633" alt="An orange red hot poker flower in a misty forest, Dhankuta" loading="lazy"></div><figcaption><b>Dhankuta</b>Red hot poker in the mist · Dhankuta</figcaption></figure>
         <figure><div class="f" style="--r:475/633"><img src="img/coffee.webp" width="475" height="633" alt="A cup of coffee on a ledge overlooking hills and clouds" loading="lazy"></div><figcaption><b>Dhankuta</b>Coffee above the clouds</figcaption></figure>
         <figure><div class="f" style="--r:844/633"><img src="img/dhankuta.webp" width="844" height="633" alt="Dhankuta town and surrounding hills in clear morning light" loading="lazy"></div><figcaption><b>Dhankuta</b>Dhankuta, morning</figcaption></figure>
-        <figure><div class="f" style="--r:1400/916"><img src="img/campus1.webp" srcset="img/campus1-800.webp 800w, img/campus1.webp 1400w" sizes="(max-width:900px) 85vw, 680px" width="1400" height="916" alt="The BPKIHS main block photographed in evening light" loading="lazy"></div><figcaption><b>Our BPKIHS</b>Main block, evening light</figcaption></figure>
-        <figure><div class="f" style="--r:1400/916"><img src="img/campus2.webp" srcset="img/campus2-800.webp 800w, img/campus2.webp 1400w" sizes="(max-width:900px) 85vw, 680px" width="1400" height="916" alt="The BPKIHS entrance portico seen from above" loading="lazy"></div><figcaption><b>Our BPKIHS</b>Entrance portico from above</figcaption></figure>
-        <figure><div class="f" style="--r:1400/916"><img src="img/campus3.webp" srcset="img/campus3-800.webp 800w, img/campus3.webp 1400w" sizes="(max-width:900px) 85vw, 680px" width="1400" height="916" alt="The BPKIHS main block with an old tree in the foreground" loading="lazy"></div><figcaption><b>Our BPKIHS</b>Main block and the old tree</figcaption></figure>
       </div>
     </div>
   </section>
