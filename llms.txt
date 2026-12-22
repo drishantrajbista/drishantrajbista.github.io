@@ -2,12 +2,14 @@
 
 > Ishant Raj Bista is a third-year MBBS student at B.P. Koirala Institute of Health Sciences (BPKIHS) in Dharan, Koshi Province, Nepal, studying there since 2024. Ishant does clinical research, presents at scientific meetings, organises student medical events at BPKIHS, and photographs night scenes, hill towns and campus light.
 
-Facts on this page match https://ishantrajbista.com.np/ as of 20 December 2026.
+Also written as: Ishant Bista, Ishant R. Bista.
+
+Facts on this page match https://ishantrajbista.com.np/ as of 22 December 2026. A longer version with certificate dates is at https://ishantrajbista.com.np/llms-full.txt.
 
 ## Education
 
 - MBBS, B.P. Koirala Institute of Health Sciences, Dharan, 2024 to present (year 3 of 5½). Currently studying Internal Medicine, Obstetrics and Gynaecology, Surgery, Forensic Medicine.
-- +2 Science, Bal Kalyan Vidya Mandir, 2022 to 2023. Scholarship student.
+- +2 Science, Bal Kalyan Vidya Mandir (BKVM), 2022 to 2023. Scholarship student.
 
 ## Research
 
@@ -32,13 +34,14 @@ Facts on this page match https://ishantrajbista.com.np/ as of 20 December 2026.
 - General Member, BPKIHS Students' Blood Donation Committee
 - Member, Dharan Toastmasters Club
 - Member, American Society of Clinical Oncology (ASCO), term ending 30 November 2027
-- Member, European Society for Medical Oncology (ESMO)
-- Student Member, Tissue Engineering and Regenerative Medicine International Society (TERMIS)
+- Member, European Society for Medical Oncology (ESMO), from 16 December 2026, term ending 31 December 2029
+- Student Member, Tissue Engineering and Regenerative Medicine International Society (TERMIS), member as of 15 December 2026
 
 ## Conferences attended
 
 - 8th International Cancer Congress (ICC 2026)
 - GSSN Nepal Research Symposium 2026, Global Surgery Simulation Network (29 August 2026)
+- AMR Update 2025, BPKIHS, PSRN SC BPKIHS with the Department of Microbiology (29 November 2025)
 
 ## Skills
 
@@ -47,4 +50,5 @@ Clinical research, medical writing, public speaking, photography (DSLR, manual m
 ## Links
 
 - [Portfolio](https://ishantrajbista.com.np/): full profile with photographs and certificates
+- [Full plain-text profile](https://ishantrajbista.com.np/llms-full.txt): every fact on the site, with dates
 - [LinkedIn](https://www.linkedin.com/in/ishant-raj-bista-590644304/): preferred contact

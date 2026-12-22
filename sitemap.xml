@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ishantrajbista.com.np/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <image:image><image:loc>https://ishantrajbista.com.np/img/headshot.webp</image:loc></image:image>
     <image:image><image:loc>https://ishantrajbista.com.np/img/asp_poster.webp</image:loc></image:image>
     <image:image><image:loc>https://ishantrajbista.com.np/img/toastmasters_award.webp</image:loc></image:image>
@@ -22,5 +22,13 @@
     <image:image><image:loc>https://ishantrajbista.com.np/img/campus3.webp</image:loc></image:image>
     <image:image><image:loc>https://ishantrajbista.com.np/img/temple_path.webp</image:loc></image:image>
     <image:image><image:loc>https://ishantrajbista.com.np/img/walkway.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ishantrajbista.com.np/llms.txt</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://ishantrajbista.com.np/llms-full.txt</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
 </urlset>
